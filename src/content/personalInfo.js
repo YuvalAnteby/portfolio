@@ -2,7 +2,7 @@ export const personalInfo = {
     "name": "Yuval Anteby",
     "email": "yuvalanteby.dev@gmail.com",
     "profileImageAlt": "Yuval Anteby",
-    "SubHeader": `Full-Stack Developer at Rafael<br>Computer Science student at Bar-Ilan University`
+    "SubHeader": `Full-Stack Developer at Rafael`
 };
 
 export const techStack = ['TypeScript', 'Node.js', 'PostgreSQL', 'Python', 'React'];
