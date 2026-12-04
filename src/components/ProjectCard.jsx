@@ -29,9 +29,14 @@ export const ProjectCard = ({repo, index}) => {
                         <h3 className="mt-0.5 text-xl font-semibold leading-tight text-white md:text-2xl">{name}</h3>
                     </div>
                 </div>
-                <p className="mt-3 flex-grow text-sm leading-6 text-cyan-50/70">
-                    {repo.description || "Project details are available on GitHub."}
-                </p>
+                <div className="mt-3 flex-grow text-sm leading-6 text-cyan-50/70">
+                    <p>{repo.description || "Project details are available on GitHub."}</p>
+                    {repo.highlights?.length > 0 && (
+                        <ul className="mt-3 list-disc space-y-1.5 pl-4 marker:text-[#00FF33]">
+                            {repo.highlights.map((line) => <li key={line}>{line}</li>)}
+                        </ul>
+                    )}
+                </div>
 
                 {topics.length > 0 && (
                     <div className="mt-4 flex flex-wrap gap-2">
