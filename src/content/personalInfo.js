@@ -14,7 +14,7 @@ export const experience = [
         type: 'Part-time',
         period: 'Aug 2025 – Present',
         summary: 'Building internal web applications and backend services that replace manual workflows, working end to end: from requirements and schema design to implementation, testing, deployment and maintenance. Onboarding and mentoring new student developers on the codebases and team practices.',
-        stack: ['NestJS', 'React', 'PostgreSQL', 'MySQL', 'Docker', 'AWS'],
+        stack: ['NestJS', 'React', 'PostgreSQL', 'MySQL', 'Docker'],
     },
     {
         company: 'Bar-Ilan University',
