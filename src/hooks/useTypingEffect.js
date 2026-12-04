@@ -24,7 +24,8 @@ export const useTypingEffect = (content, speed = 8) => {
         }
 
         const timer = setTimeout(() => {
-            setDisplayedContent(content.slice(0, displayedContent.length + 1));
+            // 3 chars per tick keeps the about text to ~1.5s
+            setDisplayedContent(content.slice(0, displayedContent.length + 3));
         }, speed);
 
         return () => clearTimeout(timer);

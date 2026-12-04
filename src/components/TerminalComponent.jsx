@@ -1,7 +1,7 @@
-import {useEffect, useState} from "react";
+import {useEffect, useRef, useState} from "react";
 import {useTypingEffect} from "../hooks/useTypingEffect";
 import {FastForward, X, Minus, Plus, Terminal} from 'lucide-react';
-import {motion, AnimatePresence} from 'framer-motion';
+import {motion, AnimatePresence, useInView} from 'framer-motion';
 
 export const TerminalComponent = ({
                                       mdFilePath,
@@ -14,12 +14,15 @@ export const TerminalComponent = ({
                                   }) => {
     // 1. ABOUT block
     const [aboutContent, setAboutContent] = useState('');
+    const terminalRef = useRef(null);
+    // start typing only once the terminal is on screen, not at page load
+    const inView = useInView(terminalRef, {once: true, amount: 0.4});
     const {
         displayedContent: aboutDisplayed,
         isTyping: isTypingAbout,
         setIsTyping: setIsTypingAbout,
         setDisplayedContent: setDisplayedAbout
-    } = useTypingEffect(aboutContent);
+    } = useTypingEffect(inView ? aboutContent : '');
 
     const [techContent, setTechContent] = useState('');
     const {
@@ -92,7 +95,7 @@ export const TerminalComponent = ({
             exit={{opacity: 0}}
             className="max-w-2xl mx-auto relative flex flex-col items-center"
         >
-            <div className="terminal-window bg-gray-900 rounded-lg p-4 border border-[#00FF33]/30 w-full">
+            <div ref={terminalRef} className="terminal-window bg-gray-900 rounded-lg p-4 border border-[#00FF33]/30 w-full">
                 {/* mac effect */}
                 <div className="flex items-center gap-2 mb-4">
                     <div className="w-3 h-3 rounded-full bg-red-500 relative group flex items-center justify-center">
