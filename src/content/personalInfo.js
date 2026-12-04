@@ -5,175 +5,87 @@ export const personalInfo = {
     "SubHeader": `Full-Stack Developer at Rafael`
 };
 
-export const techStack = ['TypeScript', 'Node.js', 'PostgreSQL', 'Python', 'React'];
+export const techStack = ['TypeScript', 'NestJS', 'React', 'PostgreSQL', 'Docker', 'AWS'];
+
+export const experience = [
+    {
+        company: 'Rafael Advanced Defense Systems',
+        role: 'Full-Stack Developer',
+        type: 'Part-time',
+        period: 'Aug 2025 – Present',
+        summary: 'Building internal web applications and backend services that replace manual workflows, working end to end: from requirements and schema design to implementation, testing, deployment and maintenance. Onboarding and mentoring new student developers on the codebases and team practices.',
+        stack: ['NestJS', 'React', 'PostgreSQL', 'MySQL', 'Docker', 'AWS'],
+    },
+    {
+        company: 'Bar-Ilan University',
+        role: 'BSc Computer Science',
+        type: 'Atidim Excellence Program',
+        period: '2024 – Aug 2027 (Expected)',
+        stack: [],
+    },
+];
+
+const icon = (path) => `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${path}`;
+const repoSearch = (query) => `https://github.com/YuvalAnteby?tab=repositories&q=${query}`;
 
 export const extendedStack = [
     {
         name: 'Languages',
         stack: [
-            {
-                name: 'TypeScript',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=typescript&type=&language=&sort=',
-                color: "#fff",
-            },
-            {
-                name: 'Python',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=python&type=&language=&sort=',
-                color: "#5A9FD4",
-            },
-            {
-                name: 'Java',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=java&type=&language=&sort=',
-                color: "#0074BD",
-            },
-            {
-                name: 'JavaScript',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=javascript&type=&language=&sort=',
-                color: "#F0DB4F"
-            }
+            {name: 'TypeScript', icon: icon('typescript/typescript-original.svg'), url: repoSearch('typescript')},
+            {name: 'JavaScript', icon: icon('javascript/javascript-original.svg'), url: repoSearch('javascript')},
+            {name: 'Python', icon: icon('python/python-original.svg'), url: repoSearch('python')},
+            {name: 'Go', icon: icon('go/go-original.svg'), url: repoSearch('go')},
+            {name: 'Java', icon: icon('java/java-original.svg'), url: repoSearch('java')},
         ]
     },
     {
         name: 'Backend',
         stack: [
-            {
-                name: 'FastAPI',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=fastapi&type=&language=&sort=',
-                color: "#049688"
-            },
-            {
-                name: 'NestJS',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=nestjs&type=&language=&sort=',
-                color: '#df234f'
-            },
-            {
-                name: 'ExpressJS',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=express&type=&language=&sort=',
-                color: '#afafaf'
-            },
-            {
-                name: 'Node.js',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=nodejs&type=&language=&sort=',
-                color: '#5fa04e'
-            }
+            {name: 'NestJS', icon: icon('nestjs/nestjs-original.svg'), url: repoSearch('nestjs')},
+            {name: 'Node.js', icon: icon('nodejs/nodejs-original-wordmark.svg'), url: repoSearch('nodejs')},
+            {name: 'ExpressJS', icon: icon('express/express-original.svg'), url: repoSearch('express')},
+            {name: 'FastAPI', icon: icon('fastapi/fastapi-original.svg'), url: repoSearch('fastapi')},
         ]
     },
     {
-        name: 'Frontend & Mobile',
+        name: 'Frontend',
         stack: [
-            {
-                name: "React",
-                icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=react&type=&language=&sort=',
-                color: "#61DAFB",
-            },
-            {
-                name: "Android",
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=android&type=&language=&sort=',
-                color: "#A4C439",
-            }
+            {name: 'React', icon: icon('react/react-original.svg'), url: repoSearch('react')},
+            {name: 'Tailwind CSS', icon: icon('tailwindcss/tailwindcss-original.svg'), url: repoSearch('tailwind')},
         ]
     },
     {
-        name: 'Databases & Cloud',
+        name: 'Databases',
         stack: [
-            {
-                name: 'PostgreSQL',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=postgres&type=&language=&sort=',
-                color: "#336791",
-            },
-            {
-                name: 'MongoDB',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=mongodb&type=&language=&sort=',
-                color: "#45A538",
-            },
-            {
-                name: 'Firebase',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=firebase&type=&language=&sort=',
-                color: "#ffa000",
-
-            }
+            {name: 'PostgreSQL', icon: icon('postgresql/postgresql-original.svg'), url: repoSearch('postgres')},
+            {name: 'MySQL', icon: icon('mysql/mysql-original.svg'), url: repoSearch('mysql')},
+            {name: 'MongoDB', icon: icon('mongodb/mongodb-original.svg'), url: repoSearch('mongodb')},
         ]
     },
     {
-        name: 'DevOps & Infrastructure',
+        name: 'Cloud & DevOps',
         stack: [
-            {
-                name: 'Docker',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=docker&type=&language=&sort=',
-                color: "#2496ED"
-            },
-            {
-                name: 'CI/CD - GitHub Actions',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=ci-cd&type=&language=&sort=',
-                color: "#2088FF"
-            },
-            {
-                name: 'Linux',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg',
-                url: null,
-                color: "#FCC624"
-            }
+            {name: 'AWS', icon: icon('amazonwebservices/amazonwebservices-original.svg'), url: null},
+            {name: 'Azure', icon: icon('azure/azure-original.svg'), url: repoSearch('azure')},
+            {name: 'Terraform', icon: icon('terraform/terraform-original.svg'), url: repoSearch('terraform')},
+            {name: 'Docker', icon: icon('docker/docker-original.svg'), url: repoSearch('docker')},
+            {name: 'NGINX', icon: icon('nginx/nginx-original.svg'), url: null},
+            {name: 'GitHub Actions', icon: icon('githubactions/githubactions-original.svg'), url: repoSearch('ci-cd')},
         ]
     },
     {
         name: 'Testing',
         stack: [
-            {
-                name: 'Pytest',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=pytest&type=&language=&sort=',
-                color: "#0A9EDC"
-            },
-            {
-                name: 'Jest',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jest/jest-plain.svg',
-                url: 'https://github.com/YuvalAnteby?tab=repositories&q=jest&type=&language=&sort=',
-                color: "#99425B"
-            }
+            {name: 'Jest', icon: icon('jest/jest-plain.svg'), url: repoSearch('jest')},
+            {name: 'Vitest', icon: icon('vitest/vitest-original.svg'), url: repoSearch('vitest')},
         ]
     },
     {
-        name: "Tools & Methodologies",
+        name: 'Tools',
         stack: [
-            {
-                name: 'Git',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg',
-                url: 'https://github.com/YuvalAnteby',
-                color: "#F34F29"
-            },
-            {
-                name: 'GitHub',
-                icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg',
-                url: 'https://github.com/YuvalAnteby',
-                color: "#181717"
-            },
-            {
-                name: "Jira",
-                icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg",
-                url: null,
-                color: "#0052cc"
-            },
-            {
-                name: "Agile",
-                icon: null,
-                url: null,
-                color: "#34D058"
-            }
+            {name: 'Git', icon: icon('git/git-original.svg'), url: 'https://github.com/YuvalAnteby'},
+            {name: 'Linux', icon: icon('linux/linux-original.svg'), url: null},
         ]
     }
 ];

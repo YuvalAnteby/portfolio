@@ -4,6 +4,7 @@ import {Navigate, Route, Routes} from 'react-router-dom';
 import Main from './pages/Main';
 import {About} from './pages/About';
 import {Projects} from './pages/Projects';
+import Experience from './pages/Experience';
 import {MainLayout} from "./layout/MainLayout";
 import NotFound from "./pages/NotFound";
 import {SocialLinks} from "./layout/SocialLinks";
@@ -27,6 +28,10 @@ const Portfolio = () => {
         <>
         <section id="home" className="scroll-mt-16">
             <Main/>
+        </section>
+
+        <section id="experience" className="scroll-mt-24 py-14 md:py-20">
+            <Experience/>
         </section>
 
         <section id="projects" className="scroll-mt-24 py-14 md:py-20">
